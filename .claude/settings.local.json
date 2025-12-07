@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(python3:*)",
+      "Bash(venv/bin/pip install:*)",
+      "Bash(venv/bin/pip install Pillow opencv-python-headless numpy svgwrite)",
+      "Bash(venv/bin/python:*)",
+      "Bash(tree:*)",
+      "Bash(awk:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
